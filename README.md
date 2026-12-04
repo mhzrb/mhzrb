@@ -1,4 +1,4 @@
-# Hi, I'm Moe!
+# Hey there!
 
 Python backend engineer in the Netherlands. Six years with Python, the last four professionally:
 I build REST APIs, backend services and automation for clients, from requirements to deployment
